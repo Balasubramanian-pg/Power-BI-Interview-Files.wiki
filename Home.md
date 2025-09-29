@@ -32,6 +32,4 @@ Here are the step-by-step instructions:
 
 That's it! You should now have just Name and Subjects columns with the combined values.
 
----
-
 **Note:** Make sure in your Group By step, you named the aggregated column "AllRows" and selected "All Rows" as the operation. If you named it something else, replace `[AllRows]` in the formula with whatever name you used.
